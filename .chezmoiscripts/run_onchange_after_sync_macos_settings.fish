@@ -19,7 +19,6 @@ set dockItems \
     /System/Applications/Apps.app \
     /System/Applications/Messages.app \
     /System/Applications/System\ Settings.app \
-    /Applications/Obsidian.app \
     /Applications/Discord.app \
     /Applications/Ghostty.app \
     /Applications/Visual\ Studio\ Code.app \
