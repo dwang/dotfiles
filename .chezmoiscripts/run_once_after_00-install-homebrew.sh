@@ -1,13 +1,5 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Brewfile hash: {{ include "private_dot_config/homebrew/Brewfile" | sha256sum }}
-
-export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
-
 # renovate: datasource=github-digest depName=Homebrew/install currentValue=main
 [[ -x "/opt/homebrew/bin/brew" ]] || /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/c9c975046f78e6e6d662deb801bd461ebd6a54ed/install.sh)"
-
-eval "$(/opt/homebrew/bin/brew shellenv)"
-
-brew bundle cleanup --install --force --global

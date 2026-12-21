@@ -1,6 +1,7 @@
 README.md
 {{ if ne .chezmoi.os "darwin" }}
-.chezmoiscripts/00-install-homebrew-packages.sh
+.chezmoiscripts/00-install-homebrew.sh
+.chezmoiscripts/01-install-homebrew-packages.sh
 .chezmoiscripts/change_remote_to_ssh.sh
 .chezmoiscripts/setup_macos.fish
 .chezmoiscripts/sync_macos_settings.fish

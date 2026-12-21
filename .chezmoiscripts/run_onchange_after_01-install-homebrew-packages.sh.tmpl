@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Brewfile hash: {{ include "private_dot_config/homebrew/Brewfile" | sha256sum }}
+
+export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
+
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+brew bundle cleanup --install --force --global

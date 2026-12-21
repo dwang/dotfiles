@@ -64,7 +64,7 @@
       "customType": "regex",
       "description": "Update SHA-pinned Homebrew install script",
       "managerFilePatterns": [
-        ".chezmoiscripts/run_onchange_after_00-install-homebrew-packages.sh.tmpl"
+        ".chezmoiscripts/run_once_after_00-install-homebrew.sh"
       ],
       "matchStrings": [
         "#\\s*renovate:\\s*datasource=github-digest\\s+depName=(?<depName>[^\\s]+)\\s+currentValue=(?<currentValue>[^\\s]+)\\n.*https://raw\\.githubusercontent\\.com/[^/]+/[^/]+/(?<currentDigest>[a-f0-9]{40})/install\\.sh"
