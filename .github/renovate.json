@@ -62,14 +62,15 @@
     },
     {
       "customType": "regex",
-      "description": "Update SHA-pinned Homebrew install script",
+      "description": "Update Homebrew.pkg version and SHA-256",
       "managerFilePatterns": [
         ".chezmoiscripts/run_once_after_00-install-homebrew.sh"
       ],
       "matchStrings": [
-        "#\\s*renovate:\\s*datasource=github-digest\\s+depName=(?<depName>[^\\s]+)\\s+currentValue=(?<currentValue>[^\\s]+)\\n.*https://raw\\.githubusercontent\\.com/[^/]+/[^/]+/(?<currentDigest>[a-f0-9]{40})/install\\.sh"
+        "#\\s*renovate:\\s*datasource=github-release-attachments\\s+depName=(?<depName>[^\\s]+)\\nHOMEBREW_VERSION=\"(?<currentValue>[^\"]+)\"\\nHOMEBREW_PKG_SHA256=\"(?<currentDigest>[a-f0-9]{64})\""
       ],
-      "datasourceTemplate": "github-digest"
+      "datasourceTemplate": "github-release-attachments",
+      "versioningTemplate": "semver"
     }
   ]
 }
